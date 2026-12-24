@@ -1,0 +1,44 @@
+{
+  "dependency_resolution": "recursive",
+  "modules": [
+    {
+      "module_id": "freebird.report-template-extensions.f-04-01-f-05-01",
+      "path": ".",
+      "version": "v1.3.0"
+    },
+    {
+      "module_id": "freebird.non-reference-definitions.finrep",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "54f17d873d78708da25fa502b3e9ff099b66b591",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.non-reference-definitions.finrep"
+      },
+      "version": "v1.3.0"
+    },
+    {
+      "module_id": "freebird.report-template.f-04-01",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "a11e246053777a4e7103651c5ca5feee3d9063db",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.report-template.f-04-01"
+      },
+      "version": "v1.3.0"
+    },
+    {
+      "module_id": "freebird.report-template.f-05-01",
+      "source": {
+        "branch": "v1.3.0",
+        "commit": "5ce96bcaee41c3866d16f8e6618fbfb219415fab",
+        "path": ".",
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.report-template.f-05-01"
+      },
+      "version": "v1.3.0"
+    }
+  ],
+  "publication_release": "v1.3.0",
+  "root_module_id": "freebird.report-template-extensions.f-04-01-f-05-01",
+  "schema_version": 2,
+  "smcubes_standard": "2.0"
+}

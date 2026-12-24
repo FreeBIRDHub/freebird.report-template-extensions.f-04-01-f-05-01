@@ -1,0 +1,62 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_structure_item_to_header.csv",
+      "row_selector": "every cube_structure_item_to_header row of freebird.report-template.f-04-01 and freebird.report-template.f-05-01, renumbered from 23000 and otherwise unchanged",
+      "rows_expected": 92,
+      "rows_written": 92,
+      "semantic_type": "cube_structure_item_to_header",
+      "sha256": "7397d7fcae1543a65ea39be076388b1e795ef7565811e802eec914c9a437095e",
+      "source_file": "artefacts/smcubes_artefacts/cube_structure_item_to_header.csv"
+    }
+  ],
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.non-reference-definitions.finrep",
+      "freebird.report-template.f-04-01",
+      "freebird.report-template.f-05-01"
+    ]
+  },
+  "dependency_versions": {
+    "freebird.non-reference-definitions.finrep": "v1.3.0",
+    "freebird.report-template.f-04-01": "v1.3.0",
+    "freebird.report-template.f-05-01": "v1.3.0"
+  },
+  "description": "EBA-vocabulary header annotations for F 04.01 and F 05.01, so their non-reference layout reports the EBA variables and members the ECB's template fixes rather than the FreeBIRD ones freebird.report-template.f-04-01 and .f-05-01 annotate.",
+  "extracted_from": [
+    {
+      "branch": "v1.0.0",
+      "commit": "d9150a55a8b294f1815971e94fc00d56d9553c05",
+      "path": ".",
+      "repository_url": "https://github.com/FreeBIRDHub/freebird.report-template.f-04-01"
+    },
+    {
+      "branch": "v1.0.0",
+      "commit": "2d2ee5cae8ada259b50fca37d8a1f26a89c30694",
+      "path": ".",
+      "repository_url": "https://github.com/FreeBIRDHub/freebird.report-template.f-05-01"
+    }
+  ],
+  "module_id": "freebird.report-template-extensions.f-04-01-f-05-01",
+  "module_type": "report_templates",
+  "notes": [
+    "The EBA variables and members F 04.01's and F 05.01's rows and columns fix, as the ECB's own report templates publish them.",
+    "freebird.report-template.f-04-01 and .f-05-01, which carry the ECB templates from v1.1.0, annotate the same headers in the FreeBIRD vocabulary instead -- TYP_FNNCL_ASST_INSTRMNT_ANNX_V fixed to TYP_INSTRMNT_1114. The viewer renders a report's annotations as its non-reference layout and derives the reference layout from them through the semantic-integration mappings, so a FreeBIRD annotation leaves the non-reference layout showing reference variables. C 07.00.a annotates in the EBA vocabulary and both its layouts are correct.",
+    "Only the annotation rows are taken. freebird.report-template.f-04-01 and .f-05-01 v1.0.0 also define rendering table F_04.01 / F_05.01, their 20 headers, 19 cells and 20 table-headers, every one of which collides with the ECB template's. These rows attach to headers the ECB templates already define, so they add no identity and collide with nothing.",
+    "A module of its own because the ECB templates, which freebird.workspace.finrep-all pins, stay as the BIRD release generated them. Only freebird.report-release.birdbench-demo pins this one.",
+    "Row ids run from 23000, above every cube_structure_item_to_header id in the release closure (max 22193), so they cannot collide with a pinned module's.",
+    "v1.1.0 (2026-12-23): renamed from freebird.report-template-extensions.f-04-01-f-05-01-ecb. freebird.report-template.f-04-01-ecb and .f-05-01-ecb, whose headers it annotates, are published as freebird.report-template.f-04-01 and .f-05-01 from v1.1.0; it depends on those at v1.1.0, the same content. Its rows still come from freebird.report-template.f-04-01 and .f-05-01 v1.0.0, the earlier eil67-line content of those repositories. No artefact changes."
+  ],
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.report-template-extensions.f-04-01-f-05-01"
+  },
+  "smcubes_standard": "2.0",
+  "status": "release",
+  "version": "v1.3.0"
+}
